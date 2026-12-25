@@ -44,6 +44,7 @@
 <div>
 
   ## 🚀 Projects
+  - **흔들흔들 눈마을**: [Unity](https://github.com/Sein819/Christmas)
   - **일링구**: [BE](https://github.com/Sein819/emergency_backend) | [FE](https://github.com/Sein819/emergency_frontend) | [AI](https://github.com/Sein819/emergency_AI)
   - **조달조달 타운**: [Unity](https://github.com/Sein819/PPS)
   - **우왕돈이다**: [BE](https://github.com/Sein819/WOOWANGTHON_TEAM_36_BE) | [FE](https://github.com/Sein819/WOOWANGTHON_TEAM_36_FE)
